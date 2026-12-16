@@ -25,3 +25,16 @@ replay_pid*
 
 # Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects
 .kotlin/
+
+# Gradle / Android
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+.idea/
+*.iml
+!gradle/wrapper/gradle-wrapper.jar
+
+# Vosk model is downloaded by setup-model.sh (too large for git)
+app/src/main/assets/model-en-us/
