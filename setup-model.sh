@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Downloads the Vosk English model (~40 MB) into the app's assets so it ships inside the APK.
-# Swap MODEL for a bigger one (e.g. vosk-model-en-us-0.22-lgraph, ~128 MB) for better accuracy.
+# Downloads the Vosk English model (~128 MB zip, ~205 MB unpacked) into the app's assets so it ships inside the APK.
+# Set MODEL=vosk-model-small-en-us-0.15 for a smaller (~40 MB), less accurate model.
 set -euo pipefail
-MODEL="${MODEL:-vosk-model-small-en-us-0.15}"
+MODEL="${MODEL:-vosk-model-en-us-0.22-lgraph}"
 DEST="app/src/main/assets/model-en-us"
 cd "$(dirname "$0")"
 tmp=$(mktemp -d)

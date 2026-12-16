@@ -14,7 +14,7 @@ Requirements: JDK 17 and the Android SDK (easiest: install Android Studio).
 
 ```bash
 cd LocalTranscript
-./setup-model.sh                 # downloads the ~40 MB model into assets
+./setup-model.sh                 # downloads the ~128 MB lgraph model into assets
 gradle wrapper --gradle-version 8.9   # one-time, or just open the folder in Android Studio
 ./gradlew assembleRelease
 # APK: app/build/outputs/apk/release/app-release.apk
@@ -23,8 +23,8 @@ gradle wrapper --gradle-version 8.9   # one-time, or just open the folder in And
 Install: plug in your phone with USB debugging on, then `adb install -r app/build/outputs/apk/release/app-release.apk`,
 or copy the APK to the phone and open it (allow "install unknown apps").
 
-## Accuracy upgrade
-`MODEL=vosk-model-en-us-0.22-lgraph ./setup-model.sh` → bigger (~128 MB) and noticeably more accurate, still realtime on modern phones.
+## Smaller model
+`MODEL=vosk-model-small-en-us-0.15 ./setup-model.sh` → ~40 MB and a smaller APK, but noticeably less accurate.
 
 ## Tests
 
