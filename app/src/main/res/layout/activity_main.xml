@@ -15,6 +15,14 @@
         android:alpha="0.7"
         android:paddingBottom="8dp" />
 
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnKeyboard"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:text="@string/setup_keyboard" />
+
     <ScrollView
         android:id="@+id/scroll"
         android:layout_width="match_parent"

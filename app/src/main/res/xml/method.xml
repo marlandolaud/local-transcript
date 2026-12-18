@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A voice subtype is what puts Transcript in the list a keyboard's microphone key switches to. -->
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.laud.localtranscript.MainActivity"
+    android:supportsSwitchingToNextInputMethod="true">
+    <subtype
+        android:label="@string/ime_label"
+        android:imeSubtypeMode="voice"
+        android:overridesImplicitlyEnabledSubtype="true" />
+</input-method>

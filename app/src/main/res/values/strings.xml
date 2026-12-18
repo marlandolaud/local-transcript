@@ -1,3 +1,17 @@
 <resources>
     <string name="app_name">Transcript</string>
+    <string name="ime_label">Transcript voice</string>
+    <string name="ime_ready">Ready — on-device, offline</string>
+    <string name="ime_listening">● Listening…</string>
+    <string name="ime_finishing">Finishing…</string>
+    <string name="ime_loading">Loading model…</string>
+    <string name="ime_model_failed">Model failed to load: %1$s</string>
+    <string name="ime_needs_mic">Microphone permission needed — tap the mic to allow it</string>
+    <string name="ime_mic_error">Mic error: %1$s</string>
+    <string name="ime_speak">Speak</string>
+    <string name="ime_stop">Stop</string>
+    <string name="ime_keyboard">Back to keyboard</string>
+    <string name="ime_backspace">Delete</string>
+    <string name="setup_keyboard">Set up keyboard</string>
+    <string name="mic_allowed_for_keyboard">Microphone allowed — go back and tap the keyboard\'s mic</string>
 </resources>

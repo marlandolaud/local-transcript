@@ -35,7 +35,7 @@ tasks.check { dependsOn(tasks.jacocoTestCoverageVerification) }
 pitest {
     junit5PluginVersion.set("1.2.1")
     pitestVersion.set("1.15.0")
-    targetClasses.set(listOf("com.laud.localtranscript.audio.*"))
+    targetClasses.set(listOf("com.laud.localtranscript.audio.*", "com.laud.localtranscript.dictation.*"))
     // The Vosk integration test is slow and not a unit test; mutate against the unit tests only.
     excludedTestClasses.set(listOf("*IntegrationTest"))
     mutationThreshold.set(90)
