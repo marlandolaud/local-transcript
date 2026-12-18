@@ -8,6 +8,21 @@ Live mic → text, fully on-device (Vosk). The app has **no INTERNET permission*
 - Records the mic in **stereo and keeps the louder channel**, so one blocked or faulty mic (seen on a Pixel 9,
   whose mono capture used a dead bottom mic) doesn't silence the app
 
+## Use as a keyboard (dictate into any app)
+
+Transcript is also a **voice keyboard**, so you can dictate straight into any text field (messages, notes, email),
+still fully offline.
+
+1. Open Transcript → **Set up keyboard** → turn on **Transcript voice**.
+2. In any app, tap your keyboard's **mic key** (Gboard picks the voice keyboard automatically). You can also pick
+   *Transcript voice* from the keyboard switcher.
+3. Tap the big mic and talk. Words appear underlined while still being decided, then firm up at each pause.
+4. Tap stop: the last words land and your normal keyboard comes back.
+
+The left key returns to your keyboard without finishing (unfinished words are dropped), and the right key is
+backspace (hold it to keep deleting). If the microphone isn't allowed yet, tapping the mic opens the app to ask.
+Keyboard dictation goes only into the field; it isn't added to the app's saved transcript.
+
 ## Build on Linux (CPU is fine)
 
 Requirements: JDK 17 and the Android SDK (easiest: install Android Studio).
